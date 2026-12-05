@@ -702,6 +702,15 @@ Here we select the paths to the executables that the app uses to
   Increase if the audio gets dropouts when the system's processing is high.  
   The default value is 300ms.
 
+**Use Native Player**  
+  Uses the native Qt6 playback engine instead of the custom FFmpeg player which is the default.
+
+**Register KataLib with the supported audio extensions**  
+  Registers all supported audio files with Windows.  
+  If some other app has already register a specific filetype, we can manually select KataLib as the default, by using the "Open with" command.  
+**Unregister KataLib from the supported audio extensions**  
+  Unregisters KataLib from all supported audio file types in Windows.
+
 ### About
 
 Info about the program in five pages:
